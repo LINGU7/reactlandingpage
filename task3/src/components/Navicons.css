@@ -1,0 +1,202 @@
+.destinations{
+     text-transform: none;
+     color: black;
+}
+.destinations li::before {
+    content: "•";
+    text-align: center;
+     margin-left: 700px;
+     padding-top: 25px;
+     border-left: 20px;
+}
+.Goa h2{
+    background-color: peru;
+    width: 200px;
+}
+.Bali h2{
+    background-color: lightblue;
+    width: 200px;
+}
+.Munnar h2{
+    background-color: lightgreen;
+    width: 200px;
+}
+.Paris h2{
+    background-color: lightcoral;
+    width: 200px;
+}
+.Mannali h2{
+    background-color: lightsalmon;
+    width: 200px;
+}
+.goa li::before {
+    content: "•";
+    text-align: center;
+    margin-left:-100px;
+    margin-top: 22px;
+    
+}
+.bali li::before {
+    content: "•";
+    text-align: center;
+     margin-left:-100px;
+    margin-top: 22px;
+    
+}
+.munnar li::before {
+    content: "•";
+    text-align: center;
+   margin-left:-100px;
+    margin-top: 22px;
+
+}
+.paris li::before {
+    content: "•";
+    text-align: center;
+     margin-left:-100px;
+    margin-top: 22px;
+
+}
+.mannali li::before {
+    content: "•";
+    text-align: center;
+   margin-left:-100px;
+    margin-top: 22px;
+}
+
+.img1 {
+    width: 300px;
+    height: 230px;
+    /* padding-left: 50px;
+    padding-top: 50px; */
+    /* margin-left: 100px;
+    margin-top: 50px; */
+    position: relative;
+    display:'inline-block';
+    left:130px ;
+    top:4px;
+    padding-top: 1px;
+    padding-bottom: 140px;
+    padding-right: 1px;
+    padding-left: 1px;
+    border-radius: 10px;
+    border-color: rgb(37, 88, 196);
+    border-style: solid;
+    transition: 1s;
+    cursor: pointer ;
+}
+.img1_{
+   position: relative;
+   display:'inline-block';
+   right: 70px;
+   bottom: 15px;
+   width: 80px;
+   height: 30px;
+   border-radius: 5px;
+   background-color: rgb(37, 88, 196);
+   color: aliceblue;
+   border-color: rgb(37, 88, 196);
+ transition: 1s;
+   
+}
+.Quotes{
+    color: rgb(27, 5, 152);
+}
+.img1_:hover{
+    background-color: rgb(27, 5, 152);
+     transform: scale(1.06);
+}
+/* .img1:hover{
+    height: 250px;
+    width: 320px;
+    
+} */
+ .img2{
+    width: 300px;
+    height: 230px;
+    position: relative;
+    left:40.5%;
+    bottom:524px;
+    padding-left:1px ;
+    padding-right:1px ;
+    padding-bottom:138px ;
+    padding-top:1px ;
+    border-style: solid;
+    border-radius: 10px;
+    border-color: rgb(37, 88, 196);
+    transition: 1s;
+    border-radius: 15px;
+ }
+.Dubai{
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+.img2_{
+    background-color: rgb(37, 88, 196);
+    color: aliceblue;
+    height: 30px;
+    width: 80px;
+    border-radius: 5px;
+    border-color: rgb(37, 88, 196);
+    position: relative;
+    left: 770px;
+    bottom: 708px;
+    transition: 1s;
+}
+.img2_:hover{
+background-color: rgb(27, 5, 152);
+transform: scale(1.06);
+}
+.img3{
+    height: 230px;
+    width: 300px;
+    position: relative;
+    left: 1200px;
+    bottom: 1070px;
+    padding-left:1px ;
+    padding-bottom:140px ;
+    padding-right:1px ;
+    padding-top:1px ;
+    border-style: solid;
+    border-radius: 10px;
+    border-color: rgb(27, 5, 152);
+    transition: 1s;
+}
+.img2:hover{
+    transform: scale(1.02);
+}
+.img1:hover{
+       transform: scale(1.02);
+
+}
+.img3_{
+    background-color: rgb(37, 88, 196);
+    color: aliceblue;
+    height: 30px;
+    width: 80px;
+    border-radius: 5px;
+    border-color: rgb(37, 88, 196);
+    transition: 1s;
+    position: relative;
+    left: 1320px;
+    bottom: 1255px;
+}
+.img3_:hover{
+    transform: scale(1.06);
+    background-color: rgb(27, 5, 152);
+    
+}
+.img3:hover{
+    transform: scale(1.02);
+}
+.navbar{
+    background-color: rgb(37, 88, 196);
+    padding-top: 30px;
+    padding-bottom: 30px;
+    position: relative;
+    margin-top: 20px;
+    bottom:30px;
+    color: rgb(192, 206, 218);
+    /* padding-left: 10px;
+    padding-right: 10px; */
+}
